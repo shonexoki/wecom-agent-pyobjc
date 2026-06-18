@@ -1,0 +1,8 @@
+# 每行一个词条，格式：
+# CATEGORY:term
+# 或直接写 term，默认归类为 BIZ
+
+BIZ:广东电信
+BIZ:天翼云总机
+BIZ:七陌
+BIZ:深汕医院

@@ -1,0 +1,6 @@
+#!/Users/xiaomeng/Downloads/prod_log/guonei/private_cloud/gc/wecom-agent-pyobjc/.venv/bin/python
+import sys
+from charset_normalizer.cli import cli_detect
+if __name__ == '__main__':
+    sys.argv[0] = sys.argv[0].removesuffix('.exe')
+    sys.exit(cli_detect())

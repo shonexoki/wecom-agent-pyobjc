@@ -1,0 +1,2 @@
+[console_scripts]
+wecom-agent = wecom_agent.cli:main

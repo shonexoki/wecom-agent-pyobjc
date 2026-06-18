@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wecom-agent-pyobjc"
+version = "0.1.0"
+description = "Local WeCom agent for macOS using pyobjc"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+  "langchain-openai>=0.2,<0.4",
+  "langgraph>=0.2,<0.4",
+  "pyobjc-core>=11.1,<12",
+  "pyobjc-framework-ApplicationServices>=11.1,<12",
+  "pyobjc-framework-Cocoa>=11.1,<12",
+  "pyobjc-framework-Quartz>=11.1,<12",
+]
+
+[project.scripts]
+wecom-agent = "wecom_agent.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
